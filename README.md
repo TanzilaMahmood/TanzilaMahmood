@@ -1,6 +1,6 @@
 # Hi, I'm Tanzila 👋
 
-I'm an MSc Artificial Intelligence student with a background in Accounting and Business Management. I'm interested in applying AI and machine learning to practical problems, particularly in financial services, data-driven decision-making and business operations.
+I'm an MSc Artificial Intelligence student with a background in Accounting and Business Management. I'm interested in applying AI and machine learning to practical problems, particularly in data-driven decision-making and business operations.
 
 I'm developing my technical skills through hands-on projects in Python, data analysis, machine learning and AI-powered applications.
 
