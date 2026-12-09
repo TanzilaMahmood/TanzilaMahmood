@@ -65,6 +65,10 @@ University of Westminster | 2019–2023
 
 Applied AI · Machine Learning · AI Engineering · Data Science · AI in Business
 
+## GitHub Contribution Snake
+
+![GitHub contribution snake](https://raw.githubusercontent.com/TanzilaMahmood/TanzilaMahmood/output/github-contribution-grid-snake.svg)
+
 ## Connect
 
 - **GitHub:** [TanzilaMahmood](https://github.com/TanzilaMahmood)
