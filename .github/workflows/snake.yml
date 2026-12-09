@@ -23,6 +23,9 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      - name: Configure Git to use SHA-1
+        run: git config --global init.defaultObjectFormat sha1
+
       - name: Publish snake animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
