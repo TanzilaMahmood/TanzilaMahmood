@@ -72,7 +72,7 @@ Applied AI · Machine Learning · AI Engineering · Data Science · AI in Busine
 ## Connect
 
 - **GitHub:** [TanzilaMahmood](https://github.com/TanzilaMahmood)
-- **LinkedIn:** Add your LinkedIn profile URL
+- **LinkedIn:** [Tanzila Mahmood](https://www.linkedin.com/in/tanzila-mahmood/)
 
 ---
 
